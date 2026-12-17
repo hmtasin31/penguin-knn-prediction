@@ -48,7 +48,7 @@ The app takes four penguin measurements and predicts the species:
 
 ## Screenshot
 
-_App screenshot will be added here._
+![Penguin Species Prediction App](screenshot.png)
 
 ## Built With
 
