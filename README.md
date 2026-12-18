@@ -1,59 +1,78 @@
 # Penguin Species Prediction
 
-A machine learning web application that predicts penguin species using the **K-Nearest Neighbors (KNN)** classification algorithm. The model is served through a Streamlit web app.
+A Machine Learning web application that predicts penguin species using the **K-Nearest Neighbors (KNN)** classification algorithm. The trained model is deployed through a Streamlit web app.
 
 ## Live Demo
 
-🚀 **[Open the Live App](https://tasin-penguin-predictor.streamlit.app/)**
+[Open Penguin Species Prediction App](https://penguin-knn-tasin.streamlit.app/)
 
 ## Project Overview
 
-The app takes four penguin measurements and predicts the species:
+The application predicts a penguin's species from four physical measurements:
 
-- Bill length (mm)
-- Bill depth (mm)
-- Flipper length (mm)
-- Body mass (g)
+- Bill Length (mm)
+- Bill Depth (mm)
+- Flipper Length (mm)
+- Body Mass (g)
 
-## Model
+It classifies penguins into three species:
+
+- Adelie
+- Chinstrap
+- Gentoo
+
+## Machine Learning Model
 
 - **Algorithm:** K-Nearest Neighbors (KNN)
-- **Number of neighbors:** 5
+- **Number of Neighbors (K):** 5
 - **Task:** Multi-class classification
+- **Preprocessing:** Median imputation and StandardScaler
 
 ## Project Files
 
-- `analysis.ipynb` — data analysis, model training, and experimentation
+- `analysis (1).ipynb` — data analysis, model training, and experimentation
 - `model.pkl` — saved trained model used by the app
 - `app.py` — Streamlit application
 - `requirements.txt` — Python dependencies
 
 ## Run Locally
 
-1. Clone this repository:
+1. Clone the repository:
+
    ```bash
    git clone https://github.com/hmtasin31/penguin-knn-prediction.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
    cd penguin-knn-prediction
    ```
 
-2. Install dependencies:
+3. Install dependencies:
+
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Start the app:
+4. Run the Streamlit application:
+
    ```bash
    streamlit run app.py
    ```
-
-## Screenshot
-
-![Penguin Species Prediction App](screenshot.png)
 
 ## Built With
 
 - Python
 - Pandas
+- NumPy
 - Scikit-learn
 - Streamlit
+- Seaborn
 - Jupyter Notebook
+
+## Author
+
+**Hanjala Mahmud Tasin**
+
+[GitHub Profile](https://github.com/hmtasin31)
